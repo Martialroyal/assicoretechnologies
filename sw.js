@@ -1,4 +1,4 @@
-const CACHE_NAME = 'assicore-mockup-v4';
+const CACHE_NAME = 'assicore-mockup-v5';
 const APP_SHELL = [
   './',
   './index.html',
