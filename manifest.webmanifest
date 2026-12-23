@@ -1,0 +1,42 @@
+{
+  "name": "ASSI CORE TECHNOLOGIES — BadgeMine",
+  "short_name": "ASSI CORE",
+  "description": "Découvrez BadgeMine Pro et BadgeMine Contrôle avec une démonstration interactive.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f8fa",
+  "theme_color": "#101b2d",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "assets/badge-mine-controle.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/badge-mine-pro.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Démo interactive",
+      "short_name": "Démo",
+      "url": "./index.html#demo",
+      "icons": [{ "src": "assets/badge-mine-controle.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Applications",
+      "short_name": "Apps",
+      "url": "./index.html#applications",
+      "icons": [{ "src": "assets/badge-mine-pro.png", "sizes": "512x512" }]
+    }
+  ]
+}

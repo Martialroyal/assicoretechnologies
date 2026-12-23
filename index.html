@@ -4,181 +4,290 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b2d">
-  <meta name="description" content="ASSI CORE TECHNOLOGIES conçoit des solutions numériques utiles et évolutives pour les entreprises, les industries et les organisations. Découvrez nos applications et notre vision.">
+  <meta name="description" content="ASSI CORE TECHNOLOGIES — BadgeMine Pro et BadgeMine Contrôle 1.3.0. Découvrez une démonstration interactive de création, contrôle et traçabilité des badges.">
   <meta name="author" content="ASSI CORE TECHNOLOGIES">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="ASSI CORE TECHNOLOGIES — Une vision africaine, une ambition mondiale">
-  <meta property="og:description" content="Des technologies utiles pour répondre aux défis d'aujourd'hui et construire les solutions de demain.">
+  <meta property="og:title" content="ASSI CORE TECHNOLOGIES — BadgeMine en action">
+  <meta property="og:description" content="Une démonstration interactive de BadgeMine Pro et BadgeMine Contrôle 1.3.0.">
   <meta property="og:url" content="https://martialroyal.github.io/assicoretechnologies/">
   <meta name="twitter:card" content="summary">
-  <title>ASSI CORE TECHNOLOGIES — Une vision africaine, une ambition mondiale</title>
+  <title>ASSI CORE TECHNOLOGIES — BadgeMine en action</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"ASSI CORE TECHNOLOGIES","email":"kacoumartialassi@gmail.com","description":"Solutions numériques BadgeMine Pro et BadgeMine Contrôle."}
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Aller au contenu principal</a>
 
   <header class="site-header">
     <a class="brand" href="#accueil" aria-label="ASSI CORE TECHNOLOGIES, accueil">
       <span class="brand-mark" aria-hidden="true"><span>AC</span><i></i></span>
-      <span class="brand-name">ASSI CORE <small>TECHNOLOGIES</small></span>
+      <span class="brand-name">ASSI CORE <small data-i18n="brand_small">TECHNOLOGIES</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-navigation">☰</button>
     <nav class="main-nav" id="main-navigation" aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a>
-      <a href="#applications">Applications</a>
-      <a href="#fonctionnalites">Fonctionnalités</a>
-      <a href="#vision">Notre vision</a>
-      <a href="#fondateur">Fondateur</a>
-      <a class="nav-contact" href="#contact">Nous contacter <span aria-hidden="true">↗</span></a>
+      <a href="#accueil" data-i18n="nav_home">Accueil</a>
+      <a href="#demo" data-i18n="nav_demo">Démo</a>
+      <a href="#applications" data-i18n="nav_apps">Applications</a>
+      <a href="#fonctionnalites" data-i18n="nav_features">Fonctionnalités</a>
+      <a href="#confiance" data-i18n="nav_trust">Confiance</a>
+      <a class="nav-contact" href="#contact"><span data-i18n="nav_contact">Nous contacter</span> <span aria-hidden="true">↗</span></a>
     </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="install-button" id="installPwa" type="button" data-i18n="install_pwa">Installer</button>
+    </div>
   </header>
 
   <main id="main-content">
-    <section class="hero" id="accueil" aria-labelledby="hero-title">
+    <section class="hero mock-hero" id="accueil" aria-labelledby="hero-title">
       <div class="hero-glow glow-one" aria-hidden="true"></div>
       <div class="hero-glow glow-two" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> SOLUTIONS NUMÉRIQUES · AFRIQUE</p>
-        <h1 id="hero-title">Une vision africaine.<br><span>Une ambition mondiale.</span></h1>
-        <p class="hero-copy">Nous concevons des solutions technologiques utiles, évolutives et accessibles pour répondre aux défis des entreprises, des industries et des organisations.</p>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="hero_eyebrow">BADGEMINE · DÉMO INTERACTIVE</span></p>
+        <h1 id="hero-title" data-i18n-html="hero_title">BadgeMine<br><span>en action.</span></h1>
+        <p class="hero-copy" data-i18n="hero_copy">Créez, scannez et contrôlez vos badges avec une expérience simple, rapide et hors connexion.</p>
         <div class="hero-actions">
-          <a class="button button-gold" href="#applications">Découvrir nos solutions <span aria-hidden="true">↓</span></a>
-          <a class="button button-ghost" href="#vision">Notre vision <span aria-hidden="true">↗</span></a>
+          <a class="button button-gold" href="#demo"><span data-i18n="hero_cta">Essayer la démo</span> <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="#applications"><span data-i18n="hero_secondary">Voir les applications</span> <span aria-hidden="true">↗</span></a>
+          <button class="button button-ghost ai-button" id="aiScanButton" type="button"><span aria-hidden="true">✦</span> <span data-i18n="ai_scan">Analyse IA · démo</span></button>
         </div>
-        <p class="hero-note"><span class="note-line" aria-hidden="true"></span> Construire aujourd'hui les solutions de demain.</p>
+        <p class="hero-note"><span class="note-line" aria-hidden="true"></span><span data-i18n="hero_note">Aucune installation nécessaire pour tester la démo.</span></p>
       </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-        <div class="core-card">
-          <div class="core-top"><span class="core-chip">AC</span><span class="live-dot">● INNOVATION</span></div>
-          <div class="core-symbol">⌘</div>
-          <div class="core-caption">TECHNOLOGIE<br><strong>EN ACTION</strong></div>
-          <div class="core-bottom"><span>ASSI CORE</span><span>01 / DIGITAL</span></div>
-        </div>
-        <span class="float-tag tag-one">✳ Innovation</span>
-        <span class="float-tag tag-two">⌁ Impact durable</span>
-        <span class="visual-cross cross-one">+</span>
-        <span class="visual-cross cross-two">+</span>
+      <div class="hero-visual">
+        <div class="orbit orbit-a" aria-hidden="true"></div>
+        <div class="orbit orbit-b" aria-hidden="true"></div>
+        <canvas class="ai-neural-canvas" id="aiNeuralCanvas" aria-hidden="true"></canvas>
+        <div class="ai-core-label" aria-hidden="true"><span class="ai-core-dot"></span><span data-i18n="ai_label">NEURAL DEMO · LOCAL</span></div>
+        <div class="ai-status" id="aiStatus" role="status" aria-live="polite"><span class="ai-status-dot" aria-hidden="true"></span><span id="aiStatusText" data-i18n="ai_status">Réseau neuronal · animation locale</span></div>
+        <button class="badge-3d" id="heroDemoButton" type="button" aria-label="Lancer la démonstration du badge">
+          <span class="badge-3d-front">
+            <span class="badge-3d-top"><span>BADGEMINE</span><span>PRO</span></span>
+            <img src="assets/badge-mine-controle.png" alt="" width="512" height="512">
+            <span class="badge-3d-qr" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="badge-3d-bottom">DEMO · 1001</span>
+          </span>
+          <span class="badge-scan-line" aria-hidden="true"></span>
+        </button>
+        <div class="hero-verdict" id="heroVerdict"><span aria-hidden="true">✓</span><div><strong data-i18n="hero_verdict_title">Badge valide</strong><small data-i18n="hero_verdict_sub">Entrée autorisée · Site Central</small></div></div>
+        <span class="float-tag tag-one" aria-hidden="true">✳ Interaction</span>
+        <span class="float-tag tag-two" aria-hidden="true">⌁ Hors connexion</span>
       </div>
       <div class="hero-bottom" aria-hidden="true"><span>01 — EXPLORER</span><span>ABIDJAN, CÔTE D'IVOIRE</span><span>SCROLL POUR DÉCOUVRIR ↓</span></div>
     </section>
 
+    <section class="demo-section" id="demo" aria-labelledby="demo-title">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="demo_kicker">ESSAYER SANS INSTALLER</p><h2 id="demo-title" data-i18n="demo_title">Un badge. Un scan. Un résultat.</h2></div>
+        <p data-i18n="demo_intro">Choisissez un badge de démonstration et observez le contrôle en temps réel dans votre navigateur.</p>
+      </div>
+      <div class="demo-grid">
+        <div class="demo-panel">
+          <div class="profile-picker" role="group" aria-label="Profil du visiteur">
+            <button class="profile-chip active" type="button" data-profile="director" data-i18n="profile_director">Dirigeant</button>
+            <button class="profile-chip" type="button" data-profile="officer" data-i18n="profile_officer">Contrôleur</button>
+            <button class="profile-chip" type="button" data-profile="agent" data-i18n="profile_agent">Agent</button>
+          </div>
+          <p class="profile-note" id="profileNote" data-i18n="profile_director_note">Vue d’ensemble : suivez les contrôles et les sites.</p>
+          <div class="demo-badge-options" role="group" aria-label="Badges de démonstration">
+            <button class="demo-badge-choice active" type="button" data-badge="DEMO-1001"><span aria-hidden="true">✓</span><span data-i18n="demo_valid">Badge valide</span></button>
+            <button class="demo-badge-choice" type="button" data-badge="DEMO-1002"><span aria-hidden="true">×</span><span data-i18n="demo_expired">Badge expiré</span></button>
+            <button class="demo-badge-choice" type="button" data-badge="DEMO-1003"><span aria-hidden="true">↻</span><span data-i18n="demo_repeated">Passage répété</span></button>
+          </div>
+          <div class="demo-input-row">
+            <label for="demoInput" data-i18n="demo_input_label">Matricule de démo</label>
+            <input id="demoInput" value="DEMO-1001" autocomplete="off" spellcheck="false">
+            <button class="button button-gold" id="runDemo" type="button" data-i18n="demo_run">Contrôler</button>
+          </div>
+          <div class="direction-picker" role="group" aria-label="Direction du contrôle">
+            <button class="active" type="button" data-direction="IN" data-i18n="direction_in">Entrée</button>
+            <button type="button" data-direction="OUT" data-i18n="direction_out">Sortie</button>
+          </div>
+          <button class="demo-qr-button" id="demoQr" type="button"><span class="mini-qr" aria-hidden="true">▦</span><span data-i18n="demo_qr">Scanner le QR de démonstration</span></button>
+        </div>
+        <div class="demo-result allow" id="demoResult" role="status" aria-live="polite">
+          <span class="demo-result-icon" id="demoResultIcon" aria-hidden="true">✓</span>
+          <p class="demo-result-kicker" data-i18n="demo_result_kicker">RÉSULTAT DE DÉMONSTRATION</p>
+          <h3 id="demoResultTitle">Entrée autorisée</h3>
+          <p id="demoResultText">Badge valide — sceau de démonstration vérifié.</p>
+          <dl class="demo-details">
+            <div><dt data-i18n="demo_name">Nom</dt><dd id="demoName">Awa Koné</dd></div>
+            <div><dt data-i18n="demo_site">Site</dt><dd id="demoSite">Site Central</dd></div>
+            <div><dt data-i18n="demo_direction">Direction</dt><dd id="demoDirection">Entrée</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="demo-disclaimer" data-i18n="demo_disclaimer">Données factices à but de démonstration. Aucun badge réel n’est lu et aucune donnée n’est envoyée.</p>
+    </section>
+
+    <section class="story-section" id="parcours" aria-labelledby="story-title">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="story_kicker">LE PARCOURS BADGEMINE</p><h2 id="story-title" data-i18n="story_title">De la création au rapport.</h2></div>
+        <p data-i18n="story_intro">Une chaîne simple et visible pour les équipes comme pour les responsables.</p>
+      </div>
+      <div class="story-progress" aria-hidden="true"><span id="storyProgress"></span></div>
+      <div class="story-grid">
+        <article class="story-step" data-step="1"><span class="story-number">01</span><div class="story-icon" aria-hidden="true">▦</div><h3 data-i18n="story_create_title">Créer avec Pro</h3><p data-i18n="story_create_text">Créez un badge professionnel avec ses informations et son identité visuelle.</p></article>
+        <article class="story-step" data-step="2"><span class="story-number">02</span><div class="story-icon" aria-hidden="true">⌁</div><h3 data-i18n="story_scan_title">Scanner</h3><p data-i18n="story_scan_text">Présentez le badge à la caméra ou saisissez son matricule.</p></article>
+        <article class="story-step" data-step="3"><span class="story-number">03</span><div class="story-icon" aria-hidden="true">✓</div><h3 data-i18n="story_control_title">Contrôler</h3><p data-i18n="story_control_text">Consultez le verdict, la validité et les alertes de passage.</p></article>
+        <article class="story-step" data-step="4"><span class="story-number">04</span><div class="story-icon" aria-hidden="true">⇩</div><h3 data-i18n="story_export_title">Exporter</h3><p data-i18n="story_export_text">Téléchargez les rapports journaliers, hebdomadaires ou mensuels.</p></article>
+      </div>
+    </section>
+
+    <section class="dashboard-section" id="tableau-de-bord" aria-labelledby="dashboard-title">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="dashboard_kicker">VUE D’ENSEMBLE</p><h2 id="dashboard-title" data-i18n="dashboard_title">Votre activité en un regard.</h2></div>
+        <span class="demo-label" data-i18n="demo_label">DONNÉES DE DÉMONSTRATION</span>
+      </div>
+      <div class="dashboard-grid">
+        <div class="dashboard-stats">
+          <article><span data-i18n="metric_entries">Entrées</span><strong id="metricEntries">128</strong></article>
+          <article><span data-i18n="metric_exits">Sorties</span><strong id="metricExits">114</strong></article>
+          <article><span data-i18n="metric_allowed">Autorisés</span><strong id="metricAllowed">236</strong></article>
+          <article><span data-i18n="metric_denied">Refusés</span><strong id="metricDenied">6</strong></article>
+        </div>
+        <div class="dashboard-chart">
+          <h3 data-i18n="chart_title">Contrôles par site</h3>
+          <div class="bar-row"><span>Katiola</span><div><i style="width:82%"></i></div><strong>82</strong></div>
+          <div class="bar-row"><span>Abidjan</span><div><i style="width:64%"></i></div><strong>64</strong></div>
+          <div class="bar-row"><span>Global SM</span><div><i style="width:45%"></i></div><strong>45</strong></div>
+        </div>
+        <div class="dashboard-activity">
+          <h3 data-i18n="activity_title">Derniers mouvements</h3>
+          <div id="demoActivity">
+            <div class="activity-row"><span class="activity-dot allow"></span><div><strong>Awa Koné</strong><small>Katiola · Entrée</small></div><span>✓</span></div>
+            <div class="activity-row"><span class="activity-dot allow"></span><div><strong>Jean Martin</strong><small>Abidjan · Sortie</small></div><span>✓</span></div>
+            <div class="activity-row"><span class="activity-dot deny"></span><div><strong>Badge inconnu</strong><small>Site Central · Entrée</small></div><span>×</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section apps-section" id="applications" aria-labelledby="applications-title">
       <div class="section-heading">
-        <div><p class="section-kicker">NOTRE ÉCOSYSTÈME</p><h2 id="applications-title">Nos <span>applications</span></h2></div>
-        <p>Des outils numériques pensés pour simplifier les opérations, renforcer l'organisation et accompagner le travail quotidien.</p>
+        <div><p class="section-kicker" data-i18n="apps_kicker">NOTRE ÉCOSYSTÈME</p><h2 id="applications-title"><span data-i18n="apps_title">Nos</span> <span data-i18n="apps_title_accent">applications</span></h2></div>
+        <p data-i18n="apps_intro">Des outils numériques pensés pour simplifier les opérations et accompagner le travail quotidien.</p>
       </div>
       <div class="apps-grid">
         <article class="app-card" aria-labelledby="badgemine-pro-title">
           <div class="app-art badge-art">
             <div class="art-label" aria-hidden="true">ASSI CORE / APP 001</div>
-            <img class="app-logo" src="assets/badge-mine-pro.png" alt="Logo BadgeMine Pro" width="512" height="512">
+            <img class="app-logo" src="assets/badge-mine-pro.png" alt="Logo BadgeMine Pro" width="512" height="512" loading="eager" decoding="async">
             <div class="art-bottom" aria-hidden="true">IDENTIFICATION &amp; GESTION</div>
           </div>
           <div class="app-info">
-            <div class="app-meta"><span class="app-category">IDENTIFICATION PROFESSIONNELLE</span><span class="status"><i aria-hidden="true"></i> Disponible</span></div>
+            <div class="app-meta"><span class="app-category" data-i18n="pro_category">IDENTIFICATION PROFESSIONNELLE</span><span class="status"><i aria-hidden="true"></i><span data-i18n="available">Disponible</span></span></div>
             <h3 id="badgemine-pro-title">BadgeMine <b>Pro</b></h3>
-            <p>Une application dédiée à la création et à la gestion de badges professionnels, avec une organisation adaptée aux environnements multi-sites.</p>
+            <p data-i18n="pro_description">Une application dédiée à la création et à la gestion de badges professionnels, adaptée aux environnements multi-sites.</p>
             <div class="app-actions">
-              <a class="app-link app-download" href="https://martialroyal.github.io/Badgeminepro/BadgeMinePro.apk" download="BadgeMinePro.apk" aria-label="Télécharger BadgeMine Pro — fichier APK Android">Télécharger l'application <span aria-hidden="true">↓</span></a>
-              <a class="app-web-link" href="https://martialroyal.github.io/Badgeminepro/" target="_blank" rel="noopener noreferrer">Version web <span aria-hidden="true">↗</span></a>
+              <a class="app-link app-download" href="https://martialroyal.github.io/Badgeminepro/BadgeMinePro.apk" download="BadgeMinePro.apk"><span data-i18n="download_app">Télécharger l'application</span> <span aria-hidden="true">↓</span></a>
+              <a class="app-web-link" href="https://martialroyal.github.io/Badgeminepro/" target="_blank" rel="noopener noreferrer"><span data-i18n="web_version">Version web</span> <span aria-hidden="true">↗</span></a>
             </div>
-            <p class="download-note">APK Android · installation directe sur votre téléphone</p>
+            <p class="download-note" data-i18n="android_note">APK Android · installation directe sur votre téléphone</p>
           </div>
         </article>
 
         <article class="app-card" aria-labelledby="badgemine-control-title">
           <div class="app-art control-art">
             <div class="art-label" aria-hidden="true">ASSI CORE / APP 002</div>
-            <img class="app-logo" src="assets/badge-mine-controle.png" alt="Logo BadgeMine Contrôle" width="512" height="512">
+            <img class="app-logo" src="assets/badge-mine-controle.png" alt="Logo BadgeMine Contrôle" width="512" height="512" loading="eager" decoding="async">
             <div class="art-bottom" aria-hidden="true">CONTRÔLE &amp; TRAÇABILITÉ</div>
           </div>
           <div class="app-info">
-            <div class="app-meta"><span class="app-category">CONTRÔLE DES ACCÈS</span><span class="status"><i aria-hidden="true"></i> Version 1.3.0</span></div>
+            <div class="app-meta"><span class="app-category" data-i18n="control_category">CONTRÔLE DES ACCÈS</span><span class="status"><i aria-hidden="true"></i><span data-i18n="version_control">Version 1.3.0</span></span></div>
             <h3 id="badgemine-control-title">BadgeMine <b>Contrôle</b></h3>
-            <p>Contrôlez les badges BadgeMine Pro avec un PIN chiffré, une récupération WhatsApp hors ligne, des alertes entrée/sortie et des rapports exportables.</p>
+            <p data-i18n="control_description">Contrôlez les badges BadgeMine Pro avec un PIN chiffré, une récupération WhatsApp hors ligne, des alertes entrée/sortie et des rapports exportables.</p>
             <div class="app-actions">
-              <a class="app-link app-download" href="https://martialroyal.github.io/Badge-Mine-Control/BadgeMineControle.apk" download="BadgeMineControle.apk" aria-label="Télécharger BadgeMine Contrôle 1.3.0 — fichier APK Android">Télécharger l'application <span aria-hidden="true">↓</span></a>
-              <a class="app-web-link" href="https://martialroyal.github.io/Badge-Mine-Control/" target="_blank" rel="noopener noreferrer">Version web <span aria-hidden="true">↗</span></a>
+              <a class="app-link app-download" href="https://martialroyal.github.io/Badge-Mine-Control/BadgeMineControle.apk" download="BadgeMineControle.apk"><span data-i18n="download_app">Télécharger l'application</span> <span aria-hidden="true">↓</span></a>
+              <a class="app-web-link" href="https://martialroyal.github.io/Badge-Mine-Control/" target="_blank" rel="noopener noreferrer"><span data-i18n="web_version">Version web</span> <span aria-hidden="true">↗</span></a>
             </div>
-            <p class="download-note">Version 1.3.0 · APK Android · installation directe sur votre téléphone</p>
+            <p class="download-note" data-i18n="control_android_note">Version 1.3.0 · APK Android · installation directe sur votre téléphone</p>
           </div>
         </article>
       </div>
-      <div class="future-banner"><span class="future-icon" aria-hidden="true">＋</span><div><strong>Notre écosystème est appelé à grandir.</strong><p>De nouvelles solutions viendront enrichir ce catalogue au fil de nos développements.</p></div><span class="future-index" aria-hidden="true">03 / ∞</span></div>
     </section>
 
     <section class="features-section" id="fonctionnalites" aria-labelledby="features-title">
       <div class="section-heading">
-        <div><p class="section-kicker">PENSÉES POUR LE TERRAIN</p><h2 id="features-title">Simple à utiliser.<br><span>Fiable au quotidien.</span></h2></div>
-        <p>BadgeMine Pro et BadgeMine Contrôle 1.3.0 forment un ensemble cohérent pour créer, contrôler et suivre les badges sans compliquer le travail des équipes.</p>
+        <div><p class="section-kicker" data-i18n="features_kicker">PENSÉES POUR LE TERRAIN</p><h2 id="features-title"><span data-i18n="features_title">Simple à utiliser.</span><br><span data-i18n="features_title_accent">Fiable au quotidien.</span></h2></div>
+        <p data-i18n="features_intro">BadgeMine Pro et BadgeMine Contrôle 1.3.0 forment un ensemble cohérent pour créer, contrôler et suivre les badges.</p>
       </div>
       <div class="features-grid">
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⌁</span><h3>Fonctionne hors connexion</h3><p>Les données restent disponibles sur le téléphone pour poursuivre les opérations même sans réseau.</p></article>
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">▦</span><h3>Accès protégé</h3><p>Le PIN est chiffré et le code de récupération WhatsApp reste utilisable hors connexion.</p></article>
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">✓</span><h3>Traçabilité des passages</h3><p>Entrées, sorties, alertes de passage répété et rapports sont centralisés dans une interface claire.</p></article>
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⌂</span><h3>Organisation multi-sites</h3><p>Retrouvez les sociétés, les sites et les postes dans une organisation structurée.</p></article>
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⇩</span><h3>Export et sauvegarde</h3><p>Exportez les rapports ; les PIN et codes de récupération ne sont pas inclus dans les sauvegardes.</p></article>
-        <article class="feature-card"><span class="feature-icon" aria-hidden="true">↻</span><h3>Mises à jour suivies</h3><p>BadgeMine Contrôle 1.3.0 est publié avec ses corrections de sécurité et de contrôle.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⌁</span><h3 data-i18n="feature_offline_title">Fonctionne hors connexion</h3><p data-i18n="feature_offline_text">Les données restent disponibles sur le téléphone pour poursuivre les opérations sans réseau.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">▦</span><h3 data-i18n="feature_security_title">Accès protégé</h3><p data-i18n="feature_security_text">Le PIN est chiffré et le code de récupération WhatsApp reste utilisable hors connexion.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">✓</span><h3 data-i18n="feature_trace_title">Traçabilité des passages</h3><p data-i18n="feature_trace_text">Entrées, sorties, alertes de passage répété et rapports sont centralisés.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⌂</span><h3 data-i18n="feature_sites_title">Organisation multi-sites</h3><p data-i18n="feature_sites_text">Retrouvez les sociétés, les sites et les postes dans une organisation structurée.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">⇩</span><h3 data-i18n="feature_export_title">Export et sauvegarde</h3><p data-i18n="feature_export_text">Exportez les rapports ; les PIN et codes de récupération ne sont pas inclus dans les sauvegardes.</p></article>
+        <article class="feature-card"><span class="feature-icon" aria-hidden="true">↻</span><h3 data-i18n="feature_updates_title">Mises à jour suivies</h3><p data-i18n="feature_updates_text">BadgeMine Contrôle 1.3.0 est publié avec ses corrections de sécurité et de contrôle.</p></article>
       </div>
-      <div class="install-banner"><div><p class="section-kicker">INSTALLATION ANDROID</p><h3>Trois étapes, sans serveur.</h3><p>Téléchargez le fichier APK, ouvrez-le sur votre téléphone, puis acceptez l’installation si Android vous le demande.</p></div><a class="button button-gold" href="#applications">Choisir une application <span aria-hidden="true">↓</span></a></div>
+      <div class="install-banner"><div><p class="section-kicker" data-i18n="install_kicker">INSTALLATION ANDROID</p><h3 data-i18n="install_title">Trois étapes, sans serveur.</h3><p data-i18n="install_text">Téléchargez le fichier APK, ouvrez-le sur votre téléphone, puis acceptez l’installation si Android vous le demande.</p></div><a class="button button-gold" href="#applications"><span data-i18n="choose_app">Choisir une application</span> <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="tour-section" id="visite" aria-labelledby="tour-section-title">
+      <div class="tour-card">
+        <div><p class="section-kicker" data-i18n="tour_kicker">VISITE GUIDÉE</p><h2 id="tour-section-title" data-i18n="tour_title">Une présentation en 4 étapes.</h2><p data-i18n="tour_text">Lancez la visite animée pour découvrir BadgeMine sans lire tout le site.</p></div>
+        <button class="button button-gold" id="startTour" type="button"><span aria-hidden="true">▶</span> <span data-i18n="tour_start">Lancer la visite</span></button>
+      </div>
     </section>
 
     <section class="vision-section" id="vision" aria-labelledby="vision-title">
-      <p class="section-kicker">CAP SUR L'AVENIR</p>
-      <h2 id="vision-title">La technologie comme<br><span>moteur de transformation.</span></h2>
-      <p class="vision-intro">Notre ambition est de bâtir une entreprise technologique capable de concevoir des solutions pertinentes en Afrique et de les faire rayonner à l'échelle internationale.</p>
+      <p class="section-kicker" data-i18n="vision_kicker">CAP SUR L'AVENIR</p>
+      <h2 id="vision-title" data-i18n-html="vision_title">La technologie comme<br><span>moteur de transformation.</span></h2>
+      <p class="vision-intro" data-i18n="vision_intro">Notre ambition est de bâtir une entreprise technologique capable de concevoir des solutions pertinentes en Afrique et à l’international.</p>
       <div class="vision-grid">
-        <article><span class="vision-number">01</span><h3>Notre vision</h3><p>Devenir un acteur technologique reconnu pour sa capacité à transformer les défis réels en solutions durables.</p></article>
-        <article><span class="vision-number">02</span><h3>Notre mission</h3><p>Imaginer, développer et améliorer des outils numériques utiles, accessibles et adaptés aux réalités de leurs utilisateurs.</p></article>
-        <article><span class="vision-number">03</span><h3>Nos engagements</h3><p>Placer l'utilité, la fiabilité, l'innovation et l'amélioration continue au cœur de chaque projet.</p></article>
+        <article><span class="vision-number">01</span><h3 data-i18n="vision_our_title">Notre vision</h3><p data-i18n="vision_our_text">Devenir un acteur technologique reconnu pour transformer les défis réels en solutions durables.</p></article>
+        <article><span class="vision-number">02</span><h3 data-i18n="vision_mission_title">Notre mission</h3><p data-i18n="vision_mission_text">Imaginer, développer et améliorer des outils numériques utiles et adaptés aux réalités du terrain.</p></article>
+        <article><span class="vision-number">03</span><h3 data-i18n="vision_commit_title">Nos engagements</h3><p data-i18n="vision_commit_text">Placer l'utilité, la fiabilité, l'innovation et l'amélioration continue au cœur de chaque projet.</p></article>
       </div>
-      <div class="domains">
-        <p class="section-kicker">DOMAINES D'INNOVATION ENVISAGÉS</p>
-        <div class="domain-list"><span>Logiciels &amp; applications</span><span>Intelligence artificielle</span><span>Solutions industrielles</span><span>Systèmes numériques</span><span>Recherche &amp; développement</span></div>
-        <p class="small-note">Ces domaines représentent des axes de développement envisagés et pourront évoluer avec les projets de l'entreprise.</p>
+      <div class="domains"><p class="section-kicker" data-i18n="domains_kicker">DOMAINES D'INNOVATION ENVISAGÉS</p><div class="domain-list"><span data-i18n="domain_apps">Logiciels &amp; applications</span><span data-i18n="domain_ai">Intelligence artificielle</span><span data-i18n="domain_industry">Solutions industrielles</span><span data-i18n="domain_systems">Systèmes numériques</span><span data-i18n="domain_research">Recherche &amp; développement</span></div><p class="small-note" data-i18n="domains_note">Ces axes de développement pourront évoluer avec les projets de l'entreprise.</p></div>
+    </section>
+
+    <section class="trust-section" id="confiance" aria-labelledby="trust-title">
+      <div class="section-heading"><div><p class="section-kicker" data-i18n="trust_kicker">CONFIANCE &amp; TRANSPARENCE</p><h2 id="trust-title" data-i18n="trust_title">Des applications que vous pouvez vérifier.</h2></div><p data-i18n="trust_intro">Versions, sécurité, développeur et empreinte du fichier sont visibles au même endroit.</p></div>
+      <div class="trust-grid">
+        <article class="trust-card"><span class="trust-icon" aria-hidden="true">↻</span><h3 data-i18n="trust_updates_title">Versions et mises à jour</h3><p data-i18n="trust_updates_text">BadgeMine Contrôle 1.3.0 est la version actuelle de la maquette.</p><button class="text-button" id="checkUpdates" type="button" data-i18n="check_updates">Vérifier les mises à jour</button></article>
+        <article class="trust-card"><span class="trust-icon" aria-hidden="true">✓</span><h3 data-i18n="trust_security_title">Sécurité des données</h3><p data-i18n="trust_security_text">PIN chiffré, récupération hors ligne et secrets exclus des sauvegardes.</p><code>SHA-256 · 9e9164cb…7dda</code></article>
+        <article class="trust-card"><span class="trust-icon" aria-hidden="true">KM</span><h3 data-i18n="trust_developer_title">Développeur</h3><div class="trust-developer"><span class="founder-initials" aria-hidden="true">KM</span><div><strong>Kacou Martial Assi</strong><a href="mailto:kacoumartialassi@gmail.com">kacoumartialassi@gmail.com</a><a href="https://www.linkedin.com/search/results/all/?keywords=Kacou%20Martial%20Assi" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></article>
       </div>
+      <div class="changelog"><h3 data-i18n="changelog_title">Historique des versions</h3><ul><li><strong>1.3.0</strong><span data-i18n="changelog_130">PIN chiffré, récupération WhatsApp hors ligne et corrections des alertes de contrôle.</span></li><li><strong>1.2.0</strong><span data-i18n="changelog_120">Téléchargements Android et application autonome hors connexion.</span></li></ul></div>
     </section>
 
     <section class="founder-section" id="fondateur" aria-labelledby="founder-title">
-      <div class="founder-visual" aria-hidden="true">
-        <div class="founder-orbit founder-orbit-one"></div>
-        <div class="founder-orbit founder-orbit-two"></div>
-        <div class="founder-mark"><span>AC</span><i></i></div>
-        <div class="founder-visual-caption"><span>UNE VISION AFRICAINE</span><strong>UNE AMBITION MONDIALE</strong></div>
-      </div>
-      <div class="founder-copy">
-        <p class="section-kicker">À L'ORIGINE DE LA VISION</p>
-        <h2 id="founder-title">Une ambition portée<br>par <span>une vision.</span></h2>
-        <div class="founder-identity">
-          <span class="founder-initials" aria-hidden="true">KM</span>
-          <div><h3>Kacou Martial Assi</h3><p class="founder-role">Fondateur — ASSI CORE TECHNOLOGIES</p></div>
-        </div>
-        <p class="founder-story">À l'origine d'ASSI CORE TECHNOLOGIES, Kacou Martial Assi porte une ambition : contribuer au progrès en concevant des solutions technologiques qui répondent à des besoins concrets. Sa démarche repose sur l'observation des réalités du terrain, la créativité et la volonté de construire dans la durée.</p>
-        <blockquote class="founder-quote"><p>« La technologie prend tout son sens lorsqu'elle améliore réellement la vie et le travail des personnes. »</p><footer>— Kacou Martial Assi</footer></blockquote>
-      </div>
+      <div class="founder-visual" aria-hidden="true"><div class="founder-orbit founder-orbit-one"></div><div class="founder-orbit founder-orbit-two"></div><div class="founder-mark"><span>AC</span><i></i></div><div class="founder-visual-caption"><span>UNE VISION AFRICAINE</span><strong>UNE AMBITION MONDIALE</strong></div></div>
+      <div class="founder-copy"><p class="section-kicker" data-i18n="founder_kicker">À L'ORIGINE DE LA VISION</p><h2 id="founder-title" data-i18n-html="founder_title">Une ambition portée<br>par <span>une vision.</span></h2><div class="founder-identity"><span class="founder-initials" aria-hidden="true">KM</span><div><h3>Kacou Martial Assi</h3><p class="founder-role" data-i18n="founder_role">Fondateur — ASSI CORE TECHNOLOGIES</p></div></div><p class="founder-story" data-i18n="founder_story">À l'origine d'ASSI CORE TECHNOLOGIES, Kacou Martial Assi conçoit des solutions technologiques qui répondent à des besoins concrets.</p><blockquote class="founder-quote"><p data-i18n="founder_quote">« La technologie prend tout son sens lorsqu'elle améliore réellement la vie et le travail des personnes. »</p><footer>— Kacou Martial Assi</footer></blockquote></div>
     </section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="contact-panel">
-        <div><p class="section-kicker">CONSTRUISONS ENSEMBLE</p><h2 id="contact-title">Une idée à concrétiser ?<br><span>Parlons-en.</span></h2><p>Pour une question, une collaboration ou une présentation de nos applications, contactez-nous.</p></div>
-        <div class="contact-action"><a class="button button-gold" href="mailto:kacoumartialassi@gmail.com?subject=Contact%20-%20ASSI%20CORE%20TECHNOLOGIES">Écrire un message <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:kacoumartialassi@gmail.com">kacoumartialassi@gmail.com</a></div>
-      </div>
+      <div class="contact-panel"><div><p class="section-kicker" data-i18n="contact_kicker">CONSTRUISONS ENSEMBLE</p><h2 id="contact-title" data-i18n-html="contact_title">Une idée à concrétiser ?<br><span>Parlons-en.</span></h2><p data-i18n="contact_text">Pour une question, une collaboration ou une présentation de nos applications, contactez-nous.</p></div><div class="contact-action"><a class="button button-gold" href="mailto:kacoumartialassi@gmail.com?subject=Contact%20-%20ASSI%20CORE%20TECHNOLOGIES"><span data-i18n="contact_cta">Écrire un message</span> <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:kacoumartialassi@gmail.com">kacoumartialassi@gmail.com</a></div></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="#accueil" aria-label="ASSI CORE TECHNOLOGIES, retour à l'accueil"><span class="brand-mark" aria-hidden="true"><span>AC</span><i></i></span><span class="brand-name">ASSI CORE <small>TECHNOLOGIES</small></span></a>
-    <p>Une vision africaine. Une ambition mondiale.</p>
-    <div class="footer-bottom"><span>© <span id="year"></span> ASSI CORE TECHNOLOGIES. Tous droits réservés.</span><a href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a></div>
+    <p data-i18n="footer_tagline">Une vision africaine. Une ambition mondiale.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> ASSI CORE TECHNOLOGIES. <span data-i18n="footer_rights">Tous droits réservés.</span></span><a href="#accueil"><span data-i18n="back_top">Retour en haut</span> <span aria-hidden="true">↑</span></a></div>
   </footer>
+
+  <div class="tour-overlay" id="tourOverlay" hidden>
+    <div class="tour-dialog" role="dialog" aria-modal="true" aria-labelledby="tourTitle">
+      <button class="tour-close" id="closeTour" type="button" aria-label="Fermer la visite">×</button>
+      <p class="tour-step-label" id="tourStepLabel">Étape 1 / 4</p>
+      <div class="tour-icon" id="tourIcon" aria-hidden="true">▦</div>
+      <h2 id="tourTitle">Créer avec Pro</h2>
+      <p id="tourText">Créez un badge professionnel avec ses informations et son identité visuelle.</p>
+      <div class="tour-progress" aria-hidden="true"><span id="tourProgress"></span></div>
+      <div class="tour-controls"><button class="button button-ghost" id="prevTour" type="button">← <span data-i18n="tour_prev">Précédent</span></button><button class="button button-gold" id="nextTour" type="button"><span data-i18n="tour_next">Suivant</span> →</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
