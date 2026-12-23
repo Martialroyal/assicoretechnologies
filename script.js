@@ -41,3 +41,23 @@ if (menuButton && navigation) {
 
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Apparition progressive des contenus, sans bloquer l'affichage si JavaScript est indisponible.
+document.documentElement.classList.add('js');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const revealItems = document.querySelectorAll('.app-card, .feature-card, .vision-grid article, .founder-copy, .contact-panel, .install-banner');
+if (!reduceMotion && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -35px' });
+  revealItems.forEach((item, index) => {
+    item.classList.add('reveal');
+    item.style.transitionDelay = `${Math.min(index % 3, 2) * 70}ms`;
+    observer.observe(item);
+  });
+}
