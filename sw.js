@@ -1,4 +1,4 @@
-const CACHE_NAME = 'assicore-mockup-v5';
+const CACHE_NAME = 'assicore-mockup-v6';
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,6 +6,9 @@ const APP_SHELL = [
   './script.js',
   './manifest.webmanifest',
   './assets/favicon.svg',
+  './assets/assi-core-180.png',
+  './assets/assi-core-192.png',
+  './assets/assi-core-512.png',
   './assets/badge-mine-pro.png',
   './assets/badge-mine-controle.png',
   './version-controle.json',
